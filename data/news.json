@@ -1,170 +1,121 @@
 {
-  "generated_at": "2026-11-29T19:36:29.093902+00:00",
+  "generated_at": "2026-12-01T00:29:51.073754+00:00",
   "items": [
     {
-      "source_id": "rionegro",
-      "source_name": "Río Negro",
+      "source_id": "eldia",
+      "source_name": "El Día (La Plata)",
       "category": "Regional",
-      "title": "Condenaron a cuatro años de prisión a un hombre de San Antonio por venta de drogas, pero tendrá domiciliaria",
-      "link": "https://www.rionegro.com.ar/justicia/condenaron-a-cuatro-anos-de-prision-a-un-hombre-de-san-antonio-por-venta-de-drogas-pero-tendra-domiciliaria-4818679/",
-      "summary": "",
-      "published": "2026-11-29T19:26:44+00:00"
-    },
-    {
-      "source_id": "rionegro",
-      "source_name": "Río Negro",
-      "category": "Regional",
-      "title": "Cipolletti recibe a Sarmiento de la Banda en busca de otra final en el Federal A",
-      "link": "https://www.rionegro.com.ar/deportes/futbol/cipolletti-recibe-a-sarmiento-de-la-banda-en-busca-de-otra-final-en-el-federal-a-4818659/",
-      "summary": "",
-      "published": "2026-11-29T19:25:21+00:00"
+      "title": "Leguizamón cuestionó los problemas con el agua y la electricidad en La Plata",
+      "link": "https://www.eldia.com/politica-y-economia/leguizamon-cuestiono-los-problemas-con-el-agua-y-la-electricidad-en-la-plata-politica-y-economia_1796076000",
+      "summary": "El senador bonaerense advirti&oacute; sobre interrupciones en el suministro de agua en la zona norte y problemas el&eacute;ctricos en distintos sectores de la Ciudad. Tambi&eacute;n reclam&oacute; respuestas a Edelap y…",
+      "published": "2026-12-01T00:25:38+00:00"
     },
     {
       "source_id": "rionegro",
       "source_name": "Río Negro",
       "category": "Regional",
-      "title": "Murió Juan Amador, el chef que hizo historia con tres estrellas Michelin en Austria",
-      "link": "https://www.rionegro.com.ar/redes/murio-juan-amador-a-los-57-anos-hizo-historia-con-tres-estrellas-michelin-4818668/",
+      "title": "Vacaciones de empleadas domésticas: cuánto deben cobrar y cuándo se paga el descanso",
+      "link": "https://www.rionegro.com.ar/servicios/vacaciones-de-empleadas-domesticas-por-que-deben-pagarse-antes-de-iniciar-el-descanso-4820275/",
       "summary": "",
-      "published": "2026-11-29T19:12:11+00:00"
+      "published": "2026-12-01T00:08:20+00:00"
     },
     {
       "source_id": "eldia",
       "source_name": "El Día (La Plata)",
       "category": "Regional",
-      "title": "A preparar el bolsillo: los aumentos que llegan en transporte, alquileres, combustibles y medicina prepaga",
-      "link": "https://www.eldia.com/informacion-general/a-preparar-el-bolsillo-los-aumentos-que-llegan-en-transporte-alquileres-combustibles-y-medicina-prepaga-informacion-general_1795978853",
-      "summary": "El &uacute;ltimo mes del a&ntilde;o llega con fuertes subas en un contexto donde la inflaci&oacute;n a&uacute;n no logra perforar el 2%",
-      "published": "2026-11-29T19:02:03+00:00"
+      "title": "Crimen del albañil en La Plata: el jurado popular declaró culpables a los tres acusados",
+      "link": "https://www.eldia.com/policiales/crimen-del-albanil-en-la-plata-el-jurado-popular-declaro-culpables-a-los-tres-acusados-policiales_1796082955",
+      "summary": "",
+      "published": "2026-11-30T23:58:05+00:00"
     },
     {
       "source_id": "rionegro",
       "source_name": "Río Negro",
       "category": "Regional",
-      "title": "¿La Copa Davis vuelve al Ruca Che en 2027? Argentina conoció su rival y será local ante Eslovaquia",
-      "link": "https://www.rionegro.com.ar/deportes/la-copa-davis-vuelve-al-ruca-che-en-2027-argentina-conocio-su-rival-y-sera-local-ante-eslovaquia-4818671/",
+      "title": "El duro descargo de Julián Santero tras la definición del TN en Viedma: «Te sacan las ganas de correr»",
+      "link": "https://www.rionegro.com.ar/deportes/el-duro-descargo-de-julian-santero-tras-la-definicion-del-tn-en-viedma-te-sacan-las-ganas-de-correr-4818835/",
       "summary": "",
-      "published": "2026-11-29T19:01:53+00:00"
+      "published": "2026-11-30T23:46:56+00:00"
     },
     {
       "source_id": "rionegro",
       "source_name": "Río Negro",
       "category": "Regional",
-      "title": "El título que le faltaba: Agustín Canapino hizo los deberes y se coronó campeón en el TN Apat",
-      "link": "https://www.rionegro.com.ar/deportes/el-titulo-que-le-faltaba-agustin-canapino-hizo-los-deberes-y-se-corono-campeon-en-el-tn-apat-4818660/",
+      "title": "GNL en Río Negro: Weretilneck anticipó una licitación internacional para desarrollar una zona franca en Punta Colorada",
+      "link": "https://www.rionegro.com.ar/politica/gnl-en-rio-negro-weretilneck-anticipo-una-licitacion-internacional-para-desarrollar-una-zona-franca-en-punta-colorada-4820271/",
       "summary": "",
-      "published": "2026-11-29T19:00:30+00:00"
+      "published": "2026-11-30T23:40:38+00:00"
+    },
+    {
+      "source_id": "eldia",
+      "source_name": "El Día (La Plata)",
+      "category": "Regional",
+      "title": "Gimnasia cerró su año ante Boca: cuándo vuelve a entrenar y qué copas puede jugar en 2027",
+      "link": "https://www.eldia.com/deportes/gimnasia-cerro-su-ano-ante-boca-cuando-vuelve-a-entrenar-y-que-copas-puede-jugar-en-2027-deportes_1796080456",
+      "summary": "El plantel se re&uacute;ne en Estancia Chica este martes antes de salir de vacaciones y volver&aacute; a trabajar en las pr&oacute;ximas semanas",
+      "published": "2026-11-30T23:15:20+00:00"
     },
     {
       "source_id": "rionegro",
       "source_name": "Río Negro",
       "category": "Regional",
-      "title": "Escapó marcha atrás de un control de la Brigada Rural y lo atraparon con cuatro bolsas de carne en Río Negro",
-      "link": "https://www.rionegro.com.ar/policiales/escapo-marcha-atras-de-un-control-de-la-brigada-rural-y-lo-atraparon-con-cuatro-bolsas-de-carne-en-rio-negro-4818667/",
+      "title": "Se va la última: los horarios de Franco Colapinto para el Gran Premio de Abu Dhabi",
+      "link": "https://www.rionegro.com.ar/deportes/se-va-la-ultima-los-horarios-de-franco-colapinto-para-el-gran-premio-de-abu-dhabi-4820230/",
       "summary": "",
-      "published": "2026-11-29T18:50:26+00:00"
+      "published": "2026-11-30T23:15:00+00:00"
+    },
+    {
+      "source_id": "rionegro",
+      "source_name": "Río Negro",
+      "category": "Regional",
+      "title": "El PJ de Río Negro reivindicó la unidad y la «construcción colectiva», pero postergó definiciones",
+      "link": "https://www.rionegro.com.ar/politica/el-pj-de-rio-negro-reivindico-la-unidad-y-la-construccion-colectiva-pero-postergo-definiciones-4820204/",
+      "summary": "",
+      "published": "2026-11-30T23:12:53+00:00"
+    },
+    {
+      "source_id": "rionegro",
+      "source_name": "Río Negro",
+      "category": "Regional",
+      "title": "Bombones helados de yogur y arándanos súper saludables",
+      "link": "https://www.rionegro.com.ar/gastronomia/bombones-helados-de-yogur-y-arandanos-super-saludables/",
+      "summary": "",
+      "published": "2026-11-30T23:09:00+00:00"
     },
     {
       "source_id": "eldia",
       "source_name": "El Día (La Plata)",
       "category": "Regional",
-      "title": "VIDEO | Robaron una bicicleta en un edificio cerca de Plaza Paso y quedaron grabados de madrugada",
-      "link": "https://www.eldia.com/policiales/robaron-una-bicicleta-en-un-edificio-cerca-de-plaza-paso-y-quedaron-grabados-de-madrugada-policiales_1795977287",
-      "summary": "Los delincuentes &ldquo;ficharon&rdquo; el edificio y m&aacute;s tarde violentaron el ingreso con herramientas para cortar candados",
-      "published": "2026-11-29T18:38:18+00:00"
+      "title": "Tras ser absuelto, Marcelo Corazza prepararía una demanda laboral contra Telefe por despido",
+      "link": "https://www.eldia.com/espectaculos/tras-ser-absuelto-marcelo-corazza-prepararia-una-demanda-laboral-contra-telefe-por-despido-espectaculos_1796077384",
+      "summary": "El exproductor se realiz&oacute; los estudios m&eacute;dicos pedidos por el canal, pero ante el silencio posterior se consider&oacute; despedido y preparar&iacute;a una demanda",
+      "published": "2026-11-30T22:23:37+00:00"
     },
     {
       "source_id": "eldia",
       "source_name": "El Día (La Plata)",
       "category": "Regional",
-      "title": "VIDEO | Punta Lara: balean a un vecino por pedir que dejen de hacer ruido con las motos y bajen la música",
-      "link": "https://www.eldia.com/policiales/punta-lara-balean-a-un-vecino-por-pedir-que-dejen-de-hacer-ruido-con-las-motos-y-bajen-la-musica-policiales_1795967040",
-      "summary": "Ocurri&oacute; en horas de la madrugada en la zona de La P&eacute;rgola. En el barrio hablan de &quot;descontrol nocturno&quot; y convocan a una marcha esta tarde",
-      "published": "2026-11-29T16:14:50+00:00"
+      "title": "AFA: Rafecas pidió tasar la nueva quinta en Pilar atribuida a Toviggino",
+      "link": "https://www.eldia.com/politica-y-economia/afa-rafecas-pidio-tasar-la-nueva-quinta-en-pilar-atribuida-a-toviggino-politica-y-economia_1796074761",
+      "summary": "La medida fue encomendada a peritos tasadores de la Corte Suprema y apunta a evaluar la propiedad, sus mejoras y los bienes de valor hallados en el interior de la finca.",
+      "published": "2026-11-30T21:39:26+00:00"
     },
     {
       "source_id": "eldia",
       "source_name": "El Día (La Plata)",
       "category": "Regional",
-      "title": "Los Pumas derrotaron a Escocia en el Nations Championship",
-      "link": "https://www.eldia.com/deportes/los-pumas-se-miden-ante-escocia-por-el-nations-championship-deportes_1795959600",
-      "summary": "El seleccionado nacional se impuso por 34 a 26 y se qued&oacute; con el s&eacute;ptimo puesto del certamen",
-      "published": "2026-11-29T16:07:26+00:00"
-    },
-    {
-      "source_id": "chaco-gobierno",
-      "source_name": "Gobierno del Chaco",
-      "category": "Provincia",
-      "title": "ZDERO CELEBRÓ LOS 139 AÑOS DE COLONIA POPULAR Y ENTREGÓ TÍTULOS DE PROPIEDAD A FAMILIAS DE LA RINCONADA",
-      "link": "http://chaco.gob.ar/noticia-zdero-celebro-los-139-anos-de-colonia-popular-y-entrego-titulos-de-propiedad-a-familias-de-la-rinconada-2026-11-29-12-34",
-      "summary": "El gobernador Leandro Zdero acompañó este sábado de los festejos por el 139° aniversario de Colonia Popular, una jornada que tuvo como uno de sus momentos centrales la entrega de títulos de propiedad a seis familias de…",
-      "published": "2026-11-29T15:34:07+00:00"
-    },
-    {
-      "source_id": "eldia",
-      "source_name": "El Día (La Plata)",
-      "category": "Regional",
-      "title": "Una empresa de la mujer de Toviggino en la mira: aseguran que percibe el 2% de los partidos de la Selección",
-      "link": "https://www.eldia.com/deportes/una-empresa-de-la-mujer-de-toviggino-en-la-mira-aseguran-que-percibe-el-2-de-los-partidos-de-la-seleccion-deportes_1795962840",
-      "summary": "Revelan que el porcentaje se desprende de un acuerdo&nbsp;firmado entre la AFA que comanda Chiqui&nbsp;Tapia&nbsp;y la plataforma Deportick, perteneciente a Javier Faroni",
-      "published": "2026-11-29T14:46:01+00:00"
-    },
-    {
-      "source_id": "eldia",
-      "source_name": "El Día (La Plata)",
-      "category": "Regional",
-      "title": "Votaron Sánchez, Feijóo y Abascal en las elecciones presidenciales de España",
-      "link": "https://www.eldia.com/el-mundo/votaron-sanchez-feijoo-y-abascal-en-las-elecciones-presidenciales-de-espana-el-mundo_1795957320",
-      "summary": "El mandatario emiti&oacute; su sufragio en unos comicios que, seg&uacute;n los sondeos previos, podr&iacute;an decantar en un giro hacia la derecha",
-      "published": "2026-11-29T13:12:29+00:00"
-    },
-    {
-      "source_id": "chaco-gobierno",
-      "source_name": "Gobierno del Chaco",
-      "category": "Provincia",
-      "title": "DE UN BÚNKER NARCO A UNA COMISARÍA: EL GOBIERNO DESTINARÁ UN INMUEBLE RECUPERADO PARA FORTALECER LA SEGURIDAD EN RESISTENCIA",
-      "link": "http://chaco.gob.ar/noticia-de-un-bunker-narco-a-una-comisaria-el-gobierno-destinara-un-inmueble-recuperado-para-fortalecer-la-seguridad-en-resistencia-2026-11-28-20-51",
-      "summary": "Tras gestiones del Ministerio de Seguridad y una decisión de la Justicia, el edificio donde funcionaba un punto de venta de drogas en el Barrio Santa Catalina será destinado a la Comisaría Duodécima. El traslado…",
-      "published": "2026-11-28T23:51:08+00:00"
-    },
-    {
-      "source_id": "chaco-gobierno",
-      "source_name": "Gobierno del Chaco",
-      "category": "Provincia",
-      "title": "MÁS DE 1.000 CHICOS DISFRUTARON DE INSTANCIAS DE CIERRE DE RESISTENCIA JUEGA EN CHACO FOR EVER",
-      "link": "http://chaco.gob.ar/noticia-mas-de-1-000-chicos-disfrutaron-de-instancias-de-cierre-de-resistencia-juega-en-chaco-for-ever-2026-11-28-19-20",
-      "summary": "&nbsp;En una actividad realizada en las instalaciones del Club Chaco For Ever, más de 1.000 niños de 6 a 12 años, de las zonas sur y este de la capital chaqueña, protagonizaron una primer jornada futbolística deportiva,…",
-      "published": "2026-11-28T22:20:49+00:00"
-    },
-    {
-      "source_id": "chaco-gobierno",
-      "source_name": "Gobierno del Chaco",
-      "category": "Provincia",
-      "title": "ZDERO SUPERVISÓ LOS AVANCES DE LA OBRA DE AVENIDA ISLAS MALVINAS: “VA A CAMBIAR EL PERFIL URBANO DE RESISTENCIA”",
-      "link": "http://chaco.gob.ar/noticia-zdero-superviso-los-avances-de-la-obra-de-avenida-islas-malvinas-va-a-cambiar-el-perfil-urbano-de-resistencia-2026-11-28-16-21",
-      "summary": "Este sábado, el gobernador Leandro Zdero junto al administrador de Vialidad Provincial, Omar Canela, supervisó los avances de la obra de avenida Islas Malvinas- Soberanía, una intervención estratégica destinada a…",
-      "published": "2026-11-28T19:21:43+00:00"
-    },
-    {
-      "source_id": "chaco-gobierno",
-      "source_name": "Gobierno del Chaco",
-      "category": "Provincia",
-      "title": "PUERTO TIROL: SAMEEP MODERNIZA LA ATENCIÓN Y FACILITA LOS TRÁMITES A LOS USUARIOS",
-      "link": "http://chaco.gob.ar/noticia-puerto-tirol-sameep-moderniza-la-atencion-y-facilita-los-tramites-a-los-usuarios-2026-11-28-14-09",
-      "summary": "En el marco de las acciones de modernización y fortalecimiento de la atención al usuario, Sameep llevará adelante desde este lunes y durante toda la semana un operativo integral en Puerto Tirol, destinado especialmente…",
-      "published": "2026-11-28T17:09:00+00:00"
-    },
-    {
-      "source_id": "chaco-gobierno",
-      "source_name": "Gobierno del Chaco",
-      "category": "Provincia",
-      "title": "ZDERO ACOMPAÑÓ A LAS ESCUELAS DE FAMILIAS AGRÍCOLAS DE EL IMPENETRABLE CON EQUIPAMIENTO, INSUMOS Y AYUDA PARA FORTALECER LA EDUCACIÓN RURAL",
-      "link": "http://chaco.gob.ar/noticia-zdero-acompano-a-las-escuelas-de-familias-agricolas-de-el-impenetrable-con-equipamiento-insumos-y-ayuda-para-fortalecer-la-educacion-rural-2026-11-27-20-07",
-      "summary": "Este viernes, el Gobernador estuvo en las instituciones “Sembrando Esperanza”, del paraje La Cangayé, en Juan José Castelli, y en la UEGP N.º 252, del paraje El Retiro, en Miraflores. Se entregaron elementos,…",
-      "published": "2026-11-27T23:07:19+00:00"
+      "title": "Inauguraron obras en el Mercado Regional",
+      "link": "https://www.eldia.com/politica-y-economia/inauguraron-obras-en-el-mercado-regional-politica-y-economia_1796073033",
+      "summary": "",
+      "published": "2026-11-30T21:10:43+00:00"
     }
   ],
   "failed_sources": [
+    {
+      "id": "chaco-gobierno",
+      "name": "Gobierno del Chaco",
+      "error": "No se pudo leer el feed (<urlopen error [Errno 110] Connection timed out>)"
+    },
     {
       "id": "agencia-cyt",
       "name": "Agencia I+D+i (Ministerio de Ciencia)",
