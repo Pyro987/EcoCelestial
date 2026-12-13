@@ -1,113 +1,59 @@
 {
-  "generated_at": "2026-12-12T04:39:26.653325+00:00",
+  "generated_at": "2026-12-13T03:25:55.885635+00:00",
   "items": [
     {
       "source_id": "eldia",
       "source_name": "El Día (La Plata)",
       "category": "Regional",
-      "title": "Fiebre del burako: el juego que reúne a 200 personas cada jueves",
-      "link": "https://www.eldia.com/la-ciudad/fiebre-del-burako-el-juego-que-reune-a-200-personas-cada-jueves-la-ciudad_1797049970",
-      "summary": "La actividad comenzó hace tres años con cinco personas.  Desde entonces, con varios cambios de sede incluidos, no para de crecer con participantes que, en su mayoría, pasan los 60 años",
-      "published": "2026-12-12T04:32:50+00:00"
+      "title": "Cómo impactan las cuotas de un préstamo en los hogares argentinos",
+      "link": "https://www.eldia.com/economia-dominical/como-impactan-las-cuotas-de-un-prestamo-en-los-hogares-argentinos-economia-dominical_1797128766",
+      "summary": "La clase media busca pagar menos intereses, mientras que en los barrios populares priorizan cuotas bajas al pedir un crédito. Las diferencias en los criterios que utilizan las familias para endeudarse y los motivos",
+      "published": "2026-12-13T02:26:06+00:00"
     },
     {
       "source_id": "eldia",
       "source_name": "El Día (La Plata)",
       "category": "Regional",
-      "title": "Reconocimiento a los mejores promedios universitarios",
-      "link": "https://www.eldia.com/la-ciudad/reconocimiento-a-los-mejores-promedios-universitarios-la-ciudad_1797049850",
-      "summary": "La Ciudad distinguió con el  “Premio Joaquín V. González”  a los graduados con los rendimientos académicos más destacados",
-      "published": "2026-12-12T04:30:50+00:00"
+      "title": "Tres años de gestión con dos de estancamiento en la era Milei",
+      "link": "https://www.eldia.com/economia-dominical/tres-anos-de-gestion-con-dos-de-estancamiento-en-la-era-milei-economia-dominical_1797128646",
+      "summary": "El nivel de actividad de septiembre 2026, último dato disponible, fue virtualmente igual que el de diciembre 2024",
+      "published": "2026-12-13T02:24:06+00:00"
     },
     {
       "source_id": "eldia",
       "source_name": "El Día (La Plata)",
       "category": "Regional",
-      "title": "Fuentes sucias en Plaza Moreno por los festejos",
-      "link": "https://www.eldia.com/la-ciudad/fuentes-sucias-en-plaza-moreno-por-los-festejos-la-ciudad_1797049730",
+      "title": "El oro tiene una ventaja sobre el Bitcoin que pocos habían previsto",
+      "link": "https://www.eldia.com/economia-dominical/el-oro-tiene-una-ventaja-sobre-el-bitcoin-que-pocos-habian-previsto-economia-dominical_1797128526",
       "summary": "",
-      "published": "2026-12-12T04:28:50+00:00"
+      "published": "2026-12-13T02:22:06+00:00"
     },
     {
       "source_id": "eldia",
       "source_name": "El Día (La Plata)",
       "category": "Regional",
-      "title": "Organizan una nueva cena solidaria de Navidad",
-      "link": "https://www.eldia.com/la-ciudad/organizan-una-nueva-cena-solidaria-de-navidad-la-ciudad_1797049610",
+      "title": "Emprendedores de la Región mostraron sus proyectos",
+      "link": "https://www.eldia.com/economia-dominical/emprendedores-de-la-region-mostraron-sus-proyectos-economia-dominical_1797128406",
       "summary": "",
-      "published": "2026-12-12T04:26:50+00:00"
+      "published": "2026-12-13T02:20:06+00:00"
     },
     {
       "source_id": "eldia",
       "source_name": "El Día (La Plata)",
       "category": "Regional",
-      "title": "EL DIA junto a los vecinos en el Club 19 de Febrero",
-      "link": "https://www.eldia.com/la-ciudad/el-dia-junto-a-los-vecinos-en-el-club-19-de-febrero-la-ciudad_1797049490",
+      "title": "Cambian las reglas para la cuota Hilton y Estados Unidos",
+      "link": "https://www.eldia.com/economia-dominical/cambian-las-reglas-para-la-cuota-hilton-y-estados-unidos-economia-dominical_1797128286",
       "summary": "",
-      "published": "2026-12-12T04:24:50+00:00"
-    },
-    {
-      "source_id": "rionegro",
-      "source_name": "Río Negro",
-      "category": "Regional",
-      "title": "Germán Martínez: “El RIGI debe contemplar la inclusión de las cadenas de valor en todo el país”",
-      "link": "https://www.rionegro.com.ar/economia/el-rigi-debe-contemplar-la-inclusion-de-las-cadenas-de-valor-en-todo-el-pais/",
-      "summary": "",
-      "published": "2026-12-12T03:55:00+00:00"
-    },
-    {
-      "source_id": "rionegro",
-      "source_name": "Río Negro",
-      "category": "Regional",
-      "title": "Vaca Muerta, al límite: el 85% de las rutas de acceso estará saturado en 2028",
-      "link": "https://www.rionegro.com.ar/energia/vaca-muerta-al-limite-el-85-de-las-rutas-de-acceso-estara-saturado-en-2028/",
-      "summary": "",
-      "published": "2026-12-12T03:36:00+00:00"
-    },
-    {
-      "source_id": "rionegro",
-      "source_name": "Río Negro",
-      "category": "Regional",
-      "title": "A veinte años de la ESI, sus postulados siguen vigentes",
-      "link": "https://www.rionegro.com.ar/opinion/a-veinte-anos-de-la-esi-sus-postulados-siguen-vigentes-4834439/",
-      "summary": "",
-      "published": "2026-12-12T03:33:35+00:00"
-    },
-    {
-      "source_id": "rionegro",
-      "source_name": "Río Negro",
-      "category": "Regional",
-      "title": "Avanza la exploración del shale de Chubut: la esperanza de D-129",
-      "link": "https://www.rionegro.com.ar/energia/avanza-la-exploracion-del-shale-de-chubut-la-esperanza-de-d-129/",
-      "summary": "",
-      "published": "2026-12-12T03:30:00+00:00"
-    },
-    {
-      "source_id": "rionegro",
-      "source_name": "Río Negro",
-      "category": "Regional",
-      "title": "Palermo Aike: redoblan esfuerzos en la búsqueda de la Vaca Muerta de Santa Cruz",
-      "link": "https://www.rionegro.com.ar/energia/palermo-aike-redoblan-esfuerzos-en-la-busqueda-de-la-vaca-muerta-de-santa-cruz/",
-      "summary": "",
-      "published": "2026-12-12T03:30:00+00:00"
-    },
-    {
-      "source_id": "rionegro",
-      "source_name": "Río Negro",
-      "category": "Regional",
-      "title": "Llegó a la Patagonia por una investigación y terminó dedicado a salvar a un roedor único en el mundo",
-      "link": "https://www.rionegro.com.ar/sociedad/llego-a-la-patagonia-por-una-investigacion-y-termino-dedicado-a-salvar-a-un-roedor-unico-en-el-mundo/",
-      "summary": "",
-      "published": "2026-12-12T03:28:00+00:00"
+      "published": "2026-12-13T02:18:06+00:00"
     },
     {
       "source_id": "eldia",
       "source_name": "El Día (La Plata)",
       "category": "Regional",
-      "title": "Las ofertas en El Nene para este fin de semana",
-      "link": "https://www.eldia.com/marcasytendencias/2026-5-9-4-0-0-las-ofertas-en-el-nene-para-este-fin-de-semana-marcasytendencias",
-      "summary": "",
-      "published": "2026-12-12T00:47:45+00:00"
+      "title": "Sundance",
+      "link": "https://www.eldia.com/espectaculos/sundance-espectaculos_1797126625",
+      "summary": "Robert Pattinson, Dustin Hoffman, Keira Knightley y Andy García son algunos de los grandes nombres de la próxima edición de la muestra, que reunirá 107 películas de 42 países y territorios",
+      "published": "2026-12-13T01:50:38+00:00"
     }
   ],
   "failed_sources": [
@@ -125,6 +71,11 @@
       "id": "pagina12",
       "name": "Página/12",
       "error": "No se pudo leer el feed (<unknown>:2:2161: not well-formed (invalid token))"
+    },
+    {
+      "id": "rionegro",
+      "name": "Río Negro",
+      "error": "Remote end closed connection without response"
     }
   ]
 }
