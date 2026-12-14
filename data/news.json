@@ -1,59 +1,113 @@
 {
-  "generated_at": "2026-12-13T03:25:55.885635+00:00",
+  "generated_at": "2026-12-14T02:45:44.162020+00:00",
   "items": [
     {
-      "source_id": "eldia",
-      "source_name": "El Día (La Plata)",
+      "source_id": "rionegro",
+      "source_name": "Río Negro",
       "category": "Regional",
-      "title": "Cómo impactan las cuotas de un préstamo en los hogares argentinos",
-      "link": "https://www.eldia.com/economia-dominical/como-impactan-las-cuotas-de-un-prestamo-en-los-hogares-argentinos-economia-dominical_1797128766",
-      "summary": "La clase media busca pagar menos intereses, mientras que en los barrios populares priorizan cuotas bajas al pedir un crédito. Las diferencias en los criterios que utilizan las familias para endeudarse y los motivos",
-      "published": "2026-12-13T02:26:06+00:00"
-    },
-    {
-      "source_id": "eldia",
-      "source_name": "El Día (La Plata)",
-      "category": "Regional",
-      "title": "Tres años de gestión con dos de estancamiento en la era Milei",
-      "link": "https://www.eldia.com/economia-dominical/tres-anos-de-gestion-con-dos-de-estancamiento-en-la-era-milei-economia-dominical_1797128646",
-      "summary": "El nivel de actividad de septiembre 2026, último dato disponible, fue virtualmente igual que el de diciembre 2024",
-      "published": "2026-12-13T02:24:06+00:00"
-    },
-    {
-      "source_id": "eldia",
-      "source_name": "El Día (La Plata)",
-      "category": "Regional",
-      "title": "El oro tiene una ventaja sobre el Bitcoin que pocos habían previsto",
-      "link": "https://www.eldia.com/economia-dominical/el-oro-tiene-una-ventaja-sobre-el-bitcoin-que-pocos-habian-previsto-economia-dominical_1797128526",
+      "title": "Navidad Kids reunió a 25 mil personas en Neuquén y anticipan una nueva edición",
+      "link": "https://www.rionegro.com.ar/municipales/navidad-kids-reunio-a-25-mil-personas-en-neuquen-y-anticipan-una-nueva-edicion-4835999/",
       "summary": "",
-      "published": "2026-12-13T02:22:06+00:00"
+      "published": "2026-12-14T02:00:03+00:00"
     },
     {
-      "source_id": "eldia",
-      "source_name": "El Día (La Plata)",
+      "source_id": "rionegro",
+      "source_name": "Río Negro",
       "category": "Regional",
-      "title": "Emprendedores de la Región mostraron sus proyectos",
-      "link": "https://www.eldia.com/economia-dominical/emprendedores-de-la-region-mostraron-sus-proyectos-economia-dominical_1797128406",
+      "title": "Milei apuesta a consolidar su alianza con Trump en un G20 atravesado por tensiones globales",
+      "link": "https://www.rionegro.com.ar/politica/milei-apuesta-a-consolidar-su-alianza-con-trump-en-un-g20-atravesado-por-tensiones-globales-4835992/",
       "summary": "",
-      "published": "2026-12-13T02:20:06+00:00"
+      "published": "2026-12-14T01:45:00+00:00"
     },
     {
-      "source_id": "eldia",
-      "source_name": "El Día (La Plata)",
+      "source_id": "rionegro",
+      "source_name": "Río Negro",
       "category": "Regional",
-      "title": "Cambian las reglas para la cuota Hilton y Estados Unidos",
-      "link": "https://www.eldia.com/economia-dominical/cambian-las-reglas-para-la-cuota-hilton-y-estados-unidos-economia-dominical_1797128286",
+      "title": "Chiqui Tapia felicitó a Cipolletti: “Más que merecido ascenso”",
+      "link": "https://www.rionegro.com.ar/redes/chiqui-tapia-felicito-a-cipolletti-mas-que-merecido-ascenso-4835974/",
       "summary": "",
-      "published": "2026-12-13T02:18:06+00:00"
+      "published": "2026-12-14T01:21:46+00:00"
+    },
+    {
+      "source_id": "rionegro",
+      "source_name": "Río Negro",
+      "category": "Regional",
+      "title": "A los 50 se mudó a una casa de piedra y barro en las sierras de Córdoba, a una hora y media a pie del pueblo: «Hay que animarse a probar»",
+      "link": "https://www.rionegro.com.ar/arquitectura/a-los-50-se-mudo-a-una-casa-de-piedra-y-barro-en-las-sierras-de-cordoba-a-una-hora-y-media-a-pie-del-pueblo-hay-que-animarse-a-probar-4829770/",
+      "summary": "",
+      "published": "2026-12-14T01:10:00+00:00"
+    },
+    {
+      "source_id": "rionegro",
+      "source_name": "Río Negro",
+      "category": "Regional",
+      "title": "En fotos: Cipolletti venció a Olimpo y consiguió el ascenso a la Primera Nacional",
+      "link": "https://www.rionegro.com.ar/fotogalerias/en-fotos-cipolletti-vencio-a-olimpo-y-consiguio-el-ascenso-a-la-primera-nacional-4835965/",
+      "summary": "",
+      "published": "2026-12-14T00:55:00+00:00"
     },
     {
       "source_id": "eldia",
       "source_name": "El Día (La Plata)",
       "category": "Regional",
-      "title": "Sundance",
-      "link": "https://www.eldia.com/espectaculos/sundance-espectaculos_1797126625",
-      "summary": "Robert Pattinson, Dustin Hoffman, Keira Knightley y Andy García son algunos de los grandes nombres de la próxima edición de la muestra, que reunirá 107 películas de 42 países y territorios",
-      "published": "2026-12-13T01:50:38+00:00"
+      "title": "Sonríe el Pincha: Liga de Quito no jugará la próxima Libertadores",
+      "link": "https://www.eldia.com/deportes/sonrie-el-pincha-liga-de-quito-no-jugara-la-proxima-libertadores-deportes_1797209534",
+      "summary": "",
+      "published": "2026-12-14T00:52:23+00:00"
+    },
+    {
+      "source_id": "eldia",
+      "source_name": "El Día (La Plata)",
+      "category": "Regional",
+      "title": "Psicólogos reclaman cargos en las escuelas bonaerenses",
+      "link": "https://www.eldia.com/la-ciudad/psicologos-reclaman-cargos-en-las-escuelas-bonaerenses-para-asistir-a-equipos-de-orientacion-la-ciudad_1797206980",
+      "summary": "La entidad profesional propone modificar el nomenclador de los equipos de orientación para jerarquizar la tarea interdisciplinaria y abordar problemáticas en aulas",
+      "published": "2026-12-14T00:31:51+00:00"
+    },
+    {
+      "source_id": "rionegro",
+      "source_name": "Río Negro",
+      "category": "Regional",
+      "title": "Desplegaron un operativo de emergencia tras el accidente de un ultraliviano en El Bolsón",
+      "link": "https://www.rionegro.com.ar/sociedad/desplegaron-un-operativo-de-emergencia-tras-el-accidente-de-un-ultraliviano-en-el-bolson-4835949/",
+      "summary": "",
+      "published": "2026-12-14T00:27:50+00:00"
+    },
+    {
+      "source_id": "eldia",
+      "source_name": "El Día (La Plata)",
+      "category": "Regional",
+      "title": "VIDEOS | Cayó una pareja de ladrones tras un nuevo robo a una escuela ubicada a metros de la Autopista",
+      "link": "https://www.eldia.com/policiales/videos-cayo-una-pareja-de-ladrones-tras-un-nuevo-robo-a-una-escuela-ubicada-a-metros-de-la-autopista-policiales_1797207543",
+      "summary": "El episodio ocurrió este domingo por la tarde en la escuela ubicada en 123 y 530, donde las cámaras de monitoreo detectaron la salida de los sospechosos",
+      "published": "2026-12-14T00:26:33+00:00"
+    },
+    {
+      "source_id": "eldia",
+      "source_name": "El Día (La Plata)",
+      "category": "Regional",
+      "title": "Declararán Personalidad Destacada de La Plata a “Kelo” Gorgone por su labor rescatista de animales",
+      "link": "https://www.eldia.com/la-ciudad/declararan-personalidad-destacada-de-la-plata-a-kelo-gorgone-por-su-labor-rescatista-de-animales-la-ciudad_1797205138",
+      "summary": "La ceremonia se llevará a cabo este lunes en el Concejo Deliberante e incluirá además homenajes a referentes de distintos ámbitos de la Ciudad",
+      "published": "2026-12-13T23:39:49+00:00"
+    },
+    {
+      "source_id": "eldia",
+      "source_name": "El Día (La Plata)",
+      "category": "Regional",
+      "title": "En Gimnasia, la dirigencia prepara anuncios sobre la renovación del estadio",
+      "link": "https://www.eldia.com/deportes/en-gimnasia-la-dirigencia-prepara-anuncios-sobre-la-renovacion-del-estadio-deportes_1797202934",
+      "summary": "Se espera que el próximo lunes 21 de diciembre la Comisión Directiva encabece una conferencia",
+      "published": "2026-12-13T23:02:20+00:00"
+    },
+    {
+      "source_id": "eldia",
+      "source_name": "El Día (La Plata)",
+      "category": "Regional",
+      "title": "AFA-gate: relevan un gasto millonario en autos de lujo",
+      "link": "https://www.eldia.com/politica-y-economia/afa-gate-relevan-un-gasto-millonario-en-autos-de-lujo-politica-y-economia_1797199825",
+      "summary": "La empresa Real Central, vinculada a la entidad rectora del fútbol, compró coches caros y bienes ajenos a sus actividades",
+      "published": "2026-12-13T22:10:40+00:00"
     }
   ],
   "failed_sources": [
@@ -71,11 +125,6 @@
       "id": "pagina12",
       "name": "Página/12",
       "error": "No se pudo leer el feed (<unknown>:2:2161: not well-formed (invalid token))"
-    },
-    {
-      "id": "rionegro",
-      "name": "Río Negro",
-      "error": "Remote end closed connection without response"
     }
   ]
 }
